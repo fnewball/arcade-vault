@@ -19,6 +19,9 @@ El proyecto sigue Spec Driven Design usando los skills `/spec` y `/spec-impl` de
 
 Todavía no hay un test runner configurado.
 
+## Skills
+Usa siempre /frontend-design para hacer interfaces de usuario
+
 ## Arquitectura
 
 - **Next.js 16.2.10 / React 19.2.4, App Router** — las rutas y layouts están en `app/`. Esta es una versión de Next.js con cambios incompatibles respecto a datos de entrenamiento anteriores: **antes de escribir código que toque routing, data fetching, caching o configuración, lee la guía correspondiente en `node_modules/next/dist/docs/` (`01-app/` para App Router, `03-architecture/` para conceptos de arquitectura) y respeta los avisos de deprecación.**
