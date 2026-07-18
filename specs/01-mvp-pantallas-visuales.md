@@ -1,6 +1,6 @@
 # SPEC 01 — MVP visual de Arcade Vault (pantallas sin lógica de juego)
 
-> **Status:** Aprobado
+> **Status:** Implementado
 > **Depends on:** Ninguno (primer spec del proyecto)
 > **Date:** 2026-07-18
 > **Objective:** Construir las 5 pantallas visuales de Arcade Vault (biblioteca, detalle de juego, reproductor placeholder, autenticación y salón de la fama) como rutas reales de Next.js App Router, reutilizando los datos mock y el CSS ya migrado a globals.css, sin implementar ningún juego jugable.
