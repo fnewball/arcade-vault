@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { GameCard } from "@/components/GameCard";
 import { CATS, GAMES } from "@/lib/data";
 
-export default function Home() {
+export default function GamesPage() {
   const [q, setQ] = useState("");
   const [cat, setCat] = useState<(typeof CATS)[number]>("TODOS");
 
