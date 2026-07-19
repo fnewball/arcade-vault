@@ -10,7 +10,8 @@ export function Nav() {
   const { user, logout } = useUser();
   const [open, setOpen] = useState(false);
 
-  const isBiblioteca = pathname === "/" || pathname.startsWith("/juego");
+  const isInicio = pathname === "/";
+  const isJuegos = pathname.startsWith("/games");
   const isSalon = pathname === "/salon-de-la-fama";
   const isAuth = pathname === "/auth";
 
@@ -26,12 +27,16 @@ export function Nav() {
           </div>
         </Link>
         <div className="links">
-          <Link href="/" className={isBiblioteca ? "active" : ""}>
-            Biblioteca
+          <Link href="/" className={isInicio ? "active" : ""}>
+            Inicio
+          </Link>
+          <Link href="/games" className={isJuegos ? "active" : ""}>
+            Juegos
           </Link>
           <Link href="/salon-de-la-fama" className={isSalon ? "active" : ""}>
             Salón de la Fama
           </Link>
+          <span className="nav-static">Acerca de</span>
         </div>
         <div className="spacer"></div>
         <div className="coin-counter">
@@ -57,12 +62,16 @@ export function Nav() {
         <div className="pixel neon-cyan" style={{ fontSize: 11, marginBottom: 16 }}>
           MENÚ
         </div>
-        <Link href="/" className={isBiblioteca ? "active" : ""} onClick={close}>
-          Biblioteca
+        <Link href="/" className={isInicio ? "active" : ""} onClick={close}>
+          Inicio
+        </Link>
+        <Link href="/games" className={isJuegos ? "active" : ""} onClick={close}>
+          Juegos
         </Link>
         <Link href="/salon-de-la-fama" className={isSalon ? "active" : ""} onClick={close}>
           Salón de la Fama
         </Link>
+        <span className="nav-static">Acerca de</span>
         <Link href="/auth" className={isAuth ? "active" : ""} onClick={close}>
           {user ? "Cuenta" : "Iniciar Sesión"}
         </Link>

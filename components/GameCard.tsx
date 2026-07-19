@@ -8,7 +8,7 @@ export function GameCard({ game }: { game: Game }) {
   const tiltRef = useRef<HTMLDivElement>(null);
   const router = useRouter();
 
-  const goToGame = () => router.push(`/juego/${game.id}`);
+  const goToGame = () => router.push(`/games/${game.id}`);
 
   const onMove = (e: MouseEvent<HTMLDivElement>) => {
     const el = tiltRef.current;
